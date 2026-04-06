@@ -1,0 +1,3 @@
+#lists needed liberaries
+flask
+mysql-connector-python
